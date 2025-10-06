@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Workshop — Toggle Menu (Basic)</title>
+  <!-- Link to our small CSS file -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Defer so JS runs after HTML is loaded -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <!-- Logo / site name -->
+    <h1 class="logo">BizCo</h1>
+
+    <!-- Button that will open/close the menu on small screens -->
+    <!-- aria-controls points to the menu id; aria-expanded tells screen readers if it's open -->
+    <button id="menuBtn" class="btn" aria-controls="mainMenu" aria-expanded="false">☰ Menu</button>
+
+    <!-- Navigation menu. We keep it hidden with CSS until user clicks the button -->
+    <nav aria-label="Main">
+      <ul id="mainMenu" class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <p>This is a very basic workshop. Click the <strong>Menu</strong> button to show/hide the links.</p>
+  </main>
+
+  <footer class="footer">
+    &copy; <span id="year"></span> BizCo
+  </footer>
+</body>
+</html>
